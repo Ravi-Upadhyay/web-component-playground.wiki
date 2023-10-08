@@ -9,7 +9,7 @@
 
 ## Resources over web<a>resources-over-web</a>
 
-- Lit [https://lit.dev/]
+- [Lit](https://lit.dev/)
 
 
 ---
