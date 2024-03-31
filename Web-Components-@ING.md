@@ -23,6 +23,8 @@ lion-web is a set of highly performant, accessible and flexible white label Web 
 
 open-wc is a library that provides guides, tools and libraries for developing web components and works very well with lion-web. This library provides tools to help you with setting up a new project, building, testing, demoing and even linting of you project.
 
+<img src="https://modern-web.dev/9399dd9c.svg" width="60px">
+
 **Modern Web**
 [Website](https://modern-web.dev/) / [GitHub](https://github.com/modernweb-dev/web)
 
