@@ -10,7 +10,7 @@
 ## Resources over web<a name="resources-over-web"></a>
 
 - [Lit - Official Website](https://lit.dev/)
-- [Open WC (Tools for Web components)](https://open-wc.org/) 
-- Basic web components (such as: input elements): [Here](https://lion-web.netlify.app/fundamentals/)
+- [Open WC by ING (Tools for Web components)](https://open-wc.org/) 
+- [Lion by ING](https://lion-web.netlify.app/fundamentals/)
 
 ---
